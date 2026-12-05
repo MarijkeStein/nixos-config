@@ -3,15 +3,15 @@
 set -euxo pipefail
 
 export HOSTNAME=$(hostname)
-export REPO_PATH="/pub/backup/snapshots/borg/${HOSTNAME}"
+export REPO_PATH="/pub/backup/snapshots/borg/de-fra02-${HOSTNAME}"
 export KEY_PATH="/pub/backup/LTS/Core/Passwords/borg-${HOSTNAME}.key"
 
-mkdir "${REPO_PATH}"
+#mkdir "${REPO_PATH}"
 chmod 0700 "${REPO_PATH}"
 
-borg init --encryption=repokey-blake2 "${REPO_PATH}"
-bat "${KEY_PATH}"
+#borg init --encryption=repokey-blake2 "${REPO_PATH}"
 borg key export "${REPO_PATH}" > "${KEY_PATH}"
+bat "${KEY_PATH}"
 
 sudo mkdir /etc/borgmatic
 sudo cd /etc/borgmatic

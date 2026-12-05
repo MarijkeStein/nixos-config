@@ -1,0 +1,26 @@
+source_directories:
+    - /home
+
+repositories:
+    - path: /pub/backup/snapshots/borg/de-fra02-petcheetah
+      label: de-fra02-petcheetah
+
+exclude_caches: false
+#exclude_patterns:
+#    - '*/.cache'
+
+encryption_passcommand: "cat /root/.borg-passphrase-petcheetah"
+
+keep_daily: 90
+keep_weekly: 52
+keep_monthly: 60   # 5 years
+keep_yearly: 5
+
+checks:
+  - name: repository
+    frequency: 2 weeks
+  - name: archives
+    frequency: 1 month
+
+check_last: 2
+
