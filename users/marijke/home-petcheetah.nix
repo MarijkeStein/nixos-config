@@ -155,41 +155,55 @@
       };
 
       xfce4-panel = {
+	"panels" = [ 1 ];
         "panels/dark-mode" = true;
-        "panels/panel-1/icon-size" = 12;
+        "panels/panel-1/icon-size" = 24;
+        "panels/panel-1/length" = 100;
         "panels/panel-1/output-name" = "eDP-1";
-        "panels/panel-1/size" = 24;
+        "panels/panel-1/position-locked" = true;
+        "panels/panel-1/size" = 38;
 
-        "plugin-1" = "applicationsmenu";
+        "panels/panel-1/plugin-ids" = [ 1 2 3 11 14 4 6 7 8 12 13 9 10 ];
 
-        "plugin-2" = "tasklist";
-        "plugin-2/grouping" = 0;
+        "plugins/plugin-1" = "applicationsmenu";
 
-        "plugin-3" = "separator";
-        "plugin-3/expand" = true;
-        "plugin-3/style" = 0;
+        "plugins/plugin-2" = "tasklist";
+        "plugins/plugin-2/grouping" = 0;
 
-        "plugin-4" = "pager";
+        "plugins/plugin-3" = "separator";
+        "plugins/plugin-3/expand" = true;
+        "plugins/plugin-3/style" = 0;
 
-        "plugin-5" = "separator";
+        "plugins/plugin-4" = "pager";
 
-        "plugin-6" = "systray";
+        "plugins/plugin-5" = "separator";
+        "plugins/plugin-5/style" = 0;
 
-        "plugin-7" = "separator";
+        "plugins/plugin-6" = "systray";
 
-        "plugin-8" = "clock";
-        "plugin-8/digital-date-font" = "Sans 10";
-        "plugin-8/timezone" = "Europe/Berlin";
+        "plugins/plugin-7" = "separator";
+        "plugins/plugin-7/style" = 0;
 
-        "plugin-9" = "separator";
+        "plugins/plugin-8" = "clock";
+        "plugins/plugin-8/digital-date-font" = "Sans 10";
+        "plugins/plugin-8/timezone" = "Europe/Berlin";
 
-        "plugin-10" = "actions";
+        "plugins/plugin-9" = "separator";
+        "plugins/plugin-9/style" = 0;
 
-        "plugin-11" = "power-manager-plugin";
+        "plugins/plugin-10" = "actions";
 
-        "plugin-13" = "clock";
-        "plugin-13/digital-layout" = 3;
-        "plugin-13/digital-time-font" = "Sans 10";
+        "plugins/plugin-11" = "power-manager-plugin";
+
+        "plugins/plugin-12" = "separator";
+        "plugins/plugin-12/style" = 0;
+
+        "plugins/plugin-13" = "clock";
+        "plugins/plugin-13/digital-layout" = 3;
+        "plugins/plugin-13/digital-time-font" = "Sans 10";
+
+        "plugins/plugin-14" = "separator";
+        "plugins/plugin-14/style" = 0;
       };
 
       xfce4-screensaver = {

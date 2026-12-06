@@ -160,7 +160,7 @@
 
         "plugins/plugin-9" = "separator";
         "plugins/plugin-9/style" = 0;
-	
+
         "plugins/plugin-10" = "actions";
 
         "plugins/plugin-11" = "power-manager-plugin";
