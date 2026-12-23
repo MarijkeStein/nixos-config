@@ -15,6 +15,7 @@
 
   home.packages = [
     makemkv
+    pkgs.signal-export
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
@@ -41,12 +42,20 @@
     EDITOR = "mcedit";
   };
 
+  programs.bash = {
+    enable = true;
+    shellAliases = {
+      la="eza -al --icons --git";
+    };
+  };
+
   programs.git = {
     enable = true;
     settings = {
       user = {
         name = "Marijke Stein";
         email = "marijke.stein@gmx.de";
+        #signingkey = "4047B8F11C43DC00";
       };
       alias = {
         co = "checkout";
@@ -65,10 +74,20 @@
     enable = true;
     enableDefaultConfig = false;   # defaults will be removed in future release and get replaced by "*" (see below)
     settings = {
+      "de-fsn01-rawfear" = {
+        Hostname = "157.90.82.85";
+        IdentityFile = "~/.ssh/2026-09-13_IniAItion";
+      };
       "github.com" = {
         Hostname = "github.com";
         User = "git";
         IdentityFile = "~/.ssh/Marijke2025-GitHub";
+      };
+      "Match host ssh.strato.de user www.stein-offenbach.de" = {
+        IdentityFile = "~/.ssh/2026-10-25_skalacore-website";
+      };
+      "Match host ssh.strato.de user wvpm.org" = {
+        IdentityFile = "~/.ssh/2026-10-09_wvpm-website";
       };
       "*" = {
         ForwardAgent = false;
@@ -94,11 +113,6 @@
     enable = true;
     enableFishIntegration = true;
   };
-
-  # Flatpak:
-  #xdg.portal.enable = true;
-  #services.flatpak.enable = true;
-  #xdg.portal.extraPortals = [ pkgs.xdg-desktop-portal-xapp ];
 
   services.gpg-agent = {
     defaultCacheTtl = 30000;

@@ -73,12 +73,12 @@
     description = "Marijke Stein";
     extraGroups = [ "cdrom" "lp" "networkmanager" "scanner" "wheel" ];
     shell = pkgs.fish;
-    packages = with pkgs; [
-      makemkv
-    ];
   };
 
-  xdg.portal.enable = true;
-  xdg.portal.extraPortals = [ pkgs.xdg-desktop-portal-xapp pkgs.xdg-desktop-portal-gtk ];
+  xdg.portal = {
+    enable = true;
+    extraPortals = [ pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
+    config.common.default = "*";
+  };
 }
 
