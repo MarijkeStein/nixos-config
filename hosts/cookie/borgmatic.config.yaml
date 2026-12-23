@@ -2,7 +2,7 @@ source_directories:
     - /home
 
 repositories:
-    - path: /pub/backup/snapshots/borg/cookie
+    - path: /pub/backup/snapshots/borg/de-off01-ookie
       label: de-off01-cookie
 
 exclude_caches: true

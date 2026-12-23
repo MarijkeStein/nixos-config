@@ -2,7 +2,7 @@ source_directories:
     - /home
 
 repositories:
-    - path: /pub/backup/snapshots/borg/venus
+    - path: /pub/backup/snapshots/borg/de-off01-venus
       label: de-off01-venus
 
 exclude_caches: true

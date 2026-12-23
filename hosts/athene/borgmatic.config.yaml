@@ -2,8 +2,8 @@ source_directories:
     - /home
 
 repositories:
-    - path: /pub/backup/snapshots/borg/athene
-      label: DE-OFF-01-ATHENE
+    - path: /pub/backup/snapshots/borg/de-off01-athene
+      label: de-off01-athene
 
 exclude_caches: true
 exclude_patterns:
