@@ -41,12 +41,17 @@
     EDITOR = "mcedit";
   };
 
-  programs.bash = {
+  programs.bash.enable = true;
+
+  programs.eza = {
     enable = true;
-    shellAliases = {
-      la="eza -al --icons --git";
-    };
+    enableBashIntegration = true;
+    enableFishIntegration = true;
+    extraOptions = [ "-al" "--icons" ];
+    git = true;
   };
+
+  programs.fish.enable = true;
 
   programs.git = {
     enable = true;
