@@ -11,6 +11,7 @@
     ../../modules/desktop-latex.nix
     ../../modules/desktop-media.nix
     ../../modules/desktop-office.nix
+    ../../modules/desktop-services.nix
     ../../modules/dev-generic.nix
     ../../modules/dev-generic-extra.nix
     ../../modules/dev-gleam.nix
@@ -24,13 +25,6 @@
   ];
 
   networking.hostName = "cookie";
-
-  services.openssh = {
-    enable = true;
-    settings.PermitRootLogin = "yes";
-  };
-
-  services.smartd.enable = true;
 
   services.xserver.enable = true;
   services.xserver.displayManager.lightdm.enable = true;

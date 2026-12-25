@@ -55,4 +55,9 @@
   programs.fish.shellAliases = {
     la = "eza -ahl";
   };
+
+  services.smartd = {
+    enable = true;
+    autodetect = true;
+  };
 }

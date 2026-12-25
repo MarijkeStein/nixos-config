@@ -12,6 +12,7 @@
     ../../modules/desktop-media.nix
     ../../modules/desktop-office.nix
     ../../modules/desktop-scanner.nix
+    ../../modules/desktop-services.nix
     ../../modules/dev-generic.nix
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
@@ -30,13 +31,6 @@
   hardware.sane.extraBackends = [ pkgs.sane-airscan ];
 
   networking.hostName = "venus";
-
-  services.openssh = {
-    enable = true;
-    settings.PermitRootLogin = "yes";
-  };
-
-  services.smartd.enable = true;
 
   services.xserver.enable = true;
   services.xserver.displayManager.lightdm.enable = true;

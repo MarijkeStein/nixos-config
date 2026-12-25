@@ -10,6 +10,7 @@
     ../../modules/desktop-kde.nix
     ../../modules/desktop-latex.nix
     ../../modules/desktop-office.nix
+    ../../modules/desktop-services.nix
     ../../modules/dev-generic.nix
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
@@ -17,11 +18,6 @@
   ];
 
   networking.hostName = "athene";
-
-  services.openssh = {
-    enable = true;
-    settings.PermitRootLogin = "yes";
-  };
 
   services.pipewire = {
     enable = true;
@@ -41,8 +37,6 @@
   };
 
   services.rpcbind.enable = true;
-
-  services.smartd.enable = true;
 
   services.xserver.enable = true;
   services.xserver.displayManager.lightdm.enable = true;

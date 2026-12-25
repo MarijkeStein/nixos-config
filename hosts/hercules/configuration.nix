@@ -9,6 +9,7 @@
     ../../modules/desktop-fonts.nix
     ../../modules/desktop-kde.nix
     ../../modules/desktop-office.nix
+    ../../modules/desktop-services.nix
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
     ../../modules/network-nfs.nix
@@ -39,13 +40,6 @@
 
   programs.gamemode.enable = true;
   programs.gamescope.enable = true;
-
-  services.openssh = {
-    enable = true;
-    settings.PermitRootLogin = "yes";
-  };
-
-  services.smartd.enable = true;
 
   services.xserver.enable = true;
   services.xserver.displayManager.lightdm.enable = true;

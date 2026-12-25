@@ -6,6 +6,7 @@
     ../../modules/base.nix
     ../../modules/boot-systemd.nix
     ../../modules/desktop-apps.nix
+    ../../modules/desktop-services.nix
     ../../modules/lang-us.nix
     ../../modules/network-nfs.nix
     ../../modules/network-wifi.nix
@@ -26,18 +27,11 @@
     wayland.enable = true;
   };
 
-  services.openssh = {
-    enable = true;
-    settings.PermitRootLogin = "yes";
-  };
-
 #  services.pcscd.enable = true;
 
   services.resolved.enable = true;               # needed by OpenVPN
 
   services.rpcbind.enable = true;
-
-  services.smartd.enable = true;
 
 #  services.xserver.enable = true;
 #  services.xserver.displayManager.lightdm.enable = true;
