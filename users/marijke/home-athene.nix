@@ -2,6 +2,11 @@
 
 {
   home.homeDirectory = "/home/marijke";
+
+  home.sessionVariables = {
+    EDITOR = "mcedit";
+  };
+
   home.username = "marijke";
 
   # This value determines the Home Manager release that your configuration is
@@ -12,12 +17,6 @@
   # want to update the value, then make sure to first check the Home Manager
   # release notes.
   home.stateVersion = "25.05"; # Please read the comment before changing.
-
-  programs.home-manager.enable = true;
-
-  home.sessionVariables = {
-    EDITOR = "mcedit";
-  };
 
   programs.bash = {
     enable = true;
@@ -46,6 +45,8 @@
       signing.signByDefault = false;
     };
   };
+
+  programs.home-manager.enable = true;
 
   programs.ssh = {
     enable = true;
@@ -83,11 +84,13 @@
 
   programs.starship = {
     enable = true;
+    enableBashIntegration = true;
     enableFishIntegration = true;
   };
 
   programs.zellij = {
     enable = true;
+    enableBashIntegration = true;
     enableFishIntegration = true;
   };
 
