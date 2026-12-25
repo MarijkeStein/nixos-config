@@ -5,6 +5,7 @@
     ../../modules/base.nix
     ../../modules/boot-systemd.nix
     ../../modules/lang-de.nix
+    ../../modules/group-iniai.nix
     ../../modules/nix-flakes.nix
     ../../modules/server-ai.nix
     ../../modules/server-security.nix
@@ -52,8 +53,6 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.05"; # Did you read the comment?
-
-  users.groups.ai.gid = 2026;
 
   users.mutableUsers = true; # Users can change their password
 
