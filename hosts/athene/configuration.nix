@@ -13,6 +13,7 @@
     ../../modules/desktop-services.nix
     ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
+    ../../modules/group-family.nix
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
     ../../modules/network-nfs.nix
@@ -47,8 +48,6 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.11"; # Did you read the comment?
-
-  users.groups.family.gid = 2020;
 
   users.users.marijke = {
     uid = 2020;
