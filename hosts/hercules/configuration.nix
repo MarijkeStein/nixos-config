@@ -16,6 +16,7 @@
     ../../modules/mount-of1-pub.nix
     ../../modules/network-nfs.nix
     ../../modules/nix-autoupgrade.nix
+    ../../modules/users-kosi.nix
     ../../modules/users-marijke.nix
   ];
 
@@ -61,17 +62,5 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.05"; # Did you read the comment?
-
-  users.users.kosi = {
-    uid = 2006;
-    group = "family";
-    isNormalUser = true;
-    description = "Konstantin Stein";
-    extraGroups = [ "lp" "networkmanager" "wheel" ];
-    packages = with pkgs; [
-      protonup-qt
-      steam-run
-    ];
-  };
 }
 
