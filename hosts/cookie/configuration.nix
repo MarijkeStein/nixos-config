@@ -24,6 +24,7 @@
     ../../modules/network-nfs.nix
     ../../modules/network-wifi.nix
     ../../modules/nix-flakes.nix
+    ../../modules/users-marijke.nix
   ];
 
   networking.hostName = "cookie";
@@ -56,15 +57,6 @@
     packages = with pkgs; [
     #  thunderbird
     ];
-  };
-
-  users.users.marijke = {
-    uid = 2020;
-    group = "family";
-    isNormalUser = true;
-    description = "Marijke Stein";
-    extraGroups = [ "lp" "networkmanager" "wheel" ];
-    shell = pkgs.fish;
   };
 }
 
