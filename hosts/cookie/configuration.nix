@@ -24,6 +24,7 @@
     ../../modules/network-nfs.nix
     ../../modules/network-wifi.nix
     ../../modules/nix-flakes.nix
+    ../../modules/users/bieni.nix
     ../../modules/users-marijke.nix
   ];
 
@@ -36,17 +37,6 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.05"; # Did you read the comment?
-
-  users.users.bieni = {
-    uid = 1980;
-    group = "family";
-    isNormalUser = true;
-    description = "Sabine Stein";
-    extraGroups = [ "lp" "networkmanager" "wheel" ];
-    packages = with pkgs; [
-    #  thunderbird
-    ];
-  };
 
   users.users.caro = {
     uid = 2008;
