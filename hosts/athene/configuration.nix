@@ -54,8 +54,6 @@
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.11"; # Did you read the comment?
 
-  time.timeZone = "Europe/Berlin";
-
   users.groups.family.gid = 2020;
 
   users.users.marijke = {

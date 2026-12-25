@@ -60,4 +60,6 @@
     enable = true;
     autodetect = true;
   };
+
+  time.timeZone = "Europe/Berlin";
 }

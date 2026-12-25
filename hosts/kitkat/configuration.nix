@@ -61,8 +61,6 @@
 #    wantedBy = [ "multi-user.target" ];
 #  };
 
-  time.timeZone = "Europe/Berlin";
-
   users.users."marijke" = {
     isNormalUser = true;
     description = "Marijke Stein";
