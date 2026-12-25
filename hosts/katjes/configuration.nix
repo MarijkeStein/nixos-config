@@ -12,6 +12,7 @@
     ../../modules/desktop-media.nix
     ../../modules/desktop-office.nix
     ../../modules/desktop-services.nix
+    ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/dev-generic-extra.nix
     ../../modules/dev-python.nix
@@ -64,14 +65,6 @@
 
   services.rpcbind.enable = true;
 
-  services.xserver.enable = true;
-  services.xserver.displayManager.lightdm.enable = true;
-  services.xserver.desktopManager.xfce.enable = true;
-  services.xserver.xkb = {
-    layout = "de";
-    variant = "";
-  };
-
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
   # on your system were taken. It‘s perfectly fine and recommended to leave
@@ -100,10 +93,4 @@
 
 #   virtualisation.virtualbox.host.enable = true;
 #   virtualisation.virtualbox.host.enableExtensionPack = true;
-
-  xdg.portal = {
-    enable = true;
-    extraPortals = [ pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
-    config.common.default = "*";
-  };
 }

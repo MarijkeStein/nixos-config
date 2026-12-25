@@ -10,6 +10,7 @@
     ../../modules/desktop-kde.nix
     ../../modules/desktop-office.nix
     ../../modules/desktop-services.nix
+    ../../modules/desktop-xfce.nix
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
     ../../modules/network-nfs.nix
@@ -41,14 +42,14 @@
   programs.gamemode.enable = true;
   programs.gamescope.enable = true;
 
-  services.xserver.enable = true;
-  services.xserver.displayManager.lightdm.enable = true;
-  services.xserver.desktopManager.xfce.enable = true;
+#   services.xserver.enable = true;
+#   services.xserver.displayManager.lightdm.enable = true;
+#   services.xserver.desktopManager.xfce.enable = true;
   services.xserver.videoDrivers = [ "nvidia" ];
-  services.xserver.xkb = {
-    layout = "de";
-    variant = "";
-  };
+#   services.xserver.xkb = {
+#     layout = "de";
+#     variant = "";
+#   };
 
   system.autoUpgrade = {
     enable = true;
@@ -88,12 +89,6 @@
       protonup-qt
       steam-run
     ];
-  };
-
-  xdg.portal = {
-    enable = true;
-    extraPortals = [ pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
-    config.common.default = "*";
   };
 }
 

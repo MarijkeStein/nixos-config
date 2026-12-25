@@ -12,6 +12,7 @@
     ../../modules/desktop-media.nix
     ../../modules/desktop-office.nix
     ../../modules/desktop-services.nix
+    ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/dev-generic-extra.nix
     ../../modules/dev-gleam.nix
@@ -25,14 +26,6 @@
   ];
 
   networking.hostName = "cookie";
-
-  services.xserver.enable = true;
-  services.xserver.displayManager.lightdm.enable = true;
-  services.xserver.desktopManager.xfce.enable = true;
-  services.xserver.xkb = {
-    layout = "de";
-    variant = "";
-  };
 
 #  # Do not auto-update mobile devices as this may significantly slow down the boot process if on slow network
 #
@@ -85,12 +78,6 @@
     description = "Marijke Stein";
     extraGroups = [ "lp" "networkmanager" "wheel" ];
     shell = pkgs.fish;
-  };
-
-  xdg.portal = {
-    enable = true;
-    extraPortals = [ pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
-    config.common.default = "*";
   };
 }
 

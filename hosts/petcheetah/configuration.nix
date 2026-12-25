@@ -9,6 +9,7 @@
       ../../modules/desktop-kde.nix
       ../../modules/desktop-media.nix
       ../../modules/desktop-office.nix
+      ../../modules/desktop-xfce.nix
       ../../modules/dev-generic.nix
       ../../modules/dev-python.nix
       ../../modules/lang-de.nix
@@ -78,14 +79,6 @@
 
   services.pulseaudio.enable = false;
 
-  services.xserver.enable = true;
-  services.xserver.displayManager.lightdm.enable = true;
-  services.xserver.desktopManager.xfce.enable = true;
-  services.xserver.xkb = {
-    layout = "de";
-    variant = "";
-  };
-
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
   # on your system were taken. It‘s perfectly fine and recommended to leave
@@ -116,12 +109,6 @@
     description = "Marijke Stein";
     extraGroups = [ "lp" "networkmanager" "wheel" ];
     shell = pkgs.fish;
-  };
-
-  xdg.portal = {
-    enable = true;
-    extraPortals = [ pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
-    config.common.default = "*";
   };
 }
 

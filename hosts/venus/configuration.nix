@@ -13,6 +13,7 @@
     ../../modules/desktop-office.nix
     ../../modules/desktop-scanner.nix
     ../../modules/desktop-services.nix
+    ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
@@ -31,14 +32,6 @@
   hardware.sane.extraBackends = [ pkgs.sane-airscan ];
 
   networking.hostName = "venus";
-
-  services.xserver.enable = true;
-  services.xserver.displayManager.lightdm.enable = true;
-  services.xserver.desktopManager.xfce.enable = true;
-  services.xserver.xkb = {
-    layout = "de";
-    variant = "";
-  };
 
   system.autoUpgrade = {
     enable = true;
@@ -67,12 +60,6 @@
     description = "Marijke Stein";
     extraGroups = [ "cdrom" "lp" "networkmanager" "scanner" "wheel" ];
     shell = pkgs.fish;
-  };
-
-  xdg.portal = {
-    enable = true;
-    extraPortals = [ pkgs.xdg-desktop-portal-gtk pkgs.xdg-desktop-portal-gnome ];
-    config.common.default = "*";
   };
 }
 

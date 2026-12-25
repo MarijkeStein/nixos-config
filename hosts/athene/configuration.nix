@@ -11,6 +11,7 @@
     ../../modules/desktop-latex.nix
     ../../modules/desktop-office.nix
     ../../modules/desktop-services.nix
+    ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
@@ -37,14 +38,6 @@
   };
 
   services.rpcbind.enable = true;
-
-  services.xserver.enable = true;
-  services.xserver.displayManager.lightdm.enable = true;
-  services.xserver.desktopManager.xfce.enable = true;
-  services.xserver.xkb = {
-    layout = "de";
-    variant = "";
-  };
 
   system.autoUpgrade = {
     enable = true;
@@ -87,7 +80,4 @@
     #  thunderbird
     ];
   };
-
-  xdg.portal.enable = true;
-  xdg.portal.extraPortals = [ pkgs.xdg-desktop-portal-xapp ];
 }
