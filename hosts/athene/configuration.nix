@@ -18,6 +18,7 @@
     ../../modules/mount-of1-pub.nix
     ../../modules/network-nfs.nix
     ../../modules/nix-autoupgrade.nix
+    ../../modules/users-caro.nix
     ../../modules/users-marijke.nix
   ];
 
@@ -49,15 +50,4 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "25.11"; # Did you read the comment?
-
-  users.users.caro = {
-    uid = 2008;
-    group = "family";
-    isNormalUser = true;
-    description = "Carolin Stein";
-    extraGroups = [ "lp" "networkmanager" "wheel" ];
-    packages = with pkgs; [
-    #  thunderbird
-    ];
-  };
 }
