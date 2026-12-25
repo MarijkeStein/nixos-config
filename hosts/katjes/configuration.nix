@@ -63,8 +63,6 @@
 
   services.resolved.enable = true;               # needed by OpenVPN
 
-  services.rpcbind.enable = true;
-
   system.stateVersion = "25.05";   # Initial version of this system
 
   systemd.services.openvpn-dns-link = {

@@ -7,4 +7,6 @@
     bindfs
     nfs-utils
   ];
+
+  services.rpcbind.enable = true;
 }

@@ -41,7 +41,5 @@
     };
   };
 
-  services.rpcbind.enable = true;
-
   system.stateVersion = "25.11";   # Initial version of this system
 }
