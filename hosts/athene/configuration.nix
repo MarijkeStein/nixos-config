@@ -16,6 +16,7 @@
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
     ../../modules/network-nfs.nix
+    ../../modules/nix-autoupgrade.nix
   ];
 
   networking.hostName = "athene";
@@ -38,13 +39,6 @@
   };
 
   services.rpcbind.enable = true;
-
-  system.autoUpgrade = {
-    enable = true;
-    allowReboot = false;
-    dates = "daily";
-    randomizedDelaySec = "30min";
-  };
 
   # This value determines the NixOS release from which the default
   # settings for stateful data, like file locations and database versions
