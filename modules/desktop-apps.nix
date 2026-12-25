@@ -14,6 +14,7 @@
     gnomeExtensions.bluetooth-battery-meter
     gparted
     imagemagick
+    inkscape
     keepassxc
     libinput
     libwebp
@@ -24,6 +25,7 @@
     pinentry-gtk2
     pipewire
     pulseaudio
+    qrencode
     system-config-printer
     thunar-volman
     thunderbird
