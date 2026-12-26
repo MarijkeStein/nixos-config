@@ -24,8 +24,6 @@
 
   networking.hostName = "petcheetah";
 
-  nixpkgs.config.allowUnfree = true;
-
   system.stateVersion = "26.05";   # Initial version of this system
 
   users.users.yvonne = {

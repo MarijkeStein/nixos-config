@@ -34,8 +34,6 @@
     nvidiaSettings = true;
   };
 
-  nixpkgs.config.allowUnfree = true;
-
   # Use official NixOS CUDA binary cache to save compilation times
   nix.settings = {
     substituters = [ "https://cache.nixos-cuda.org" ];
