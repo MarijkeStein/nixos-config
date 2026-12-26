@@ -6,7 +6,6 @@
     ../../modules/base.nix
     ../../modules/boot-systemd.nix
     ../../modules/desktop-apps.nix
-    ../../modules/desktop-services.nix
     ../../modules/desktop-xfce.nix
     ../../modules/lang-us.nix
     ../../modules/network-nfs.nix

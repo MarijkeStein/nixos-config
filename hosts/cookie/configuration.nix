@@ -11,7 +11,6 @@
     ../../modules/desktop-latex.nix
     ../../modules/desktop-media.nix
     ../../modules/desktop-office.nix
-    ../../modules/desktop-services.nix
     ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/dev-generic-extra.nix
@@ -24,6 +23,7 @@
     ../../modules/network-nfs.nix
     ../../modules/network-wifi.nix
     ../../modules/nix-flakes.nix
+    ../../modules/server-security.nix
     ../../modules/users-bieni.nix
     ../../modules/users-caro.nix
     ../../modules/users-marijke.nix

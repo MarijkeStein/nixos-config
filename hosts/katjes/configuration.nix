@@ -11,7 +11,6 @@
     ../../modules/desktop-latex.nix
     ../../modules/desktop-media.nix
     ../../modules/desktop-office.nix
-    ../../modules/desktop-services.nix
     ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/dev-generic-extra.nix

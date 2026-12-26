@@ -9,7 +9,6 @@
       ../../modules/desktop-kde.nix
       ../../modules/desktop-media.nix
       ../../modules/desktop-office.nix
-      ../../modules/desktop-services.nix
       ../../modules/desktop-xfce.nix
       ../../modules/dev-generic.nix
       ../../modules/dev-python.nix

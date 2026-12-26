@@ -10,7 +10,6 @@
     ../../modules/desktop-kde.nix
     ../../modules/desktop-latex.nix
     ../../modules/desktop-office.nix
-    ../../modules/desktop-services.nix
     ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/group-family.nix

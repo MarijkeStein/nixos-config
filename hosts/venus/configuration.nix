@@ -12,7 +12,6 @@
     ../../modules/desktop-media.nix
     ../../modules/desktop-office.nix
     ../../modules/desktop-scanner.nix
-    ../../modules/desktop-services.nix
     ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/group-family.nix

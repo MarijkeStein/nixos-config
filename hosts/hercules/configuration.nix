@@ -9,7 +9,6 @@
     ../../modules/desktop-fonts.nix
     ../../modules/desktop-kde.nix
     ../../modules/desktop-office.nix
-    ../../modules/desktop-services.nix
     ../../modules/desktop-xfce.nix
     ../../modules/group-family.nix
     ../../modules/lang-de.nix
