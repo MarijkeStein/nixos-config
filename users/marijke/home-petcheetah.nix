@@ -129,7 +129,7 @@
     enable = true;
     enableBashIntegration = true;
     enableFishIntegration = true;
-    pinentry.package = pkgs.pinentry-gtk2;
+    pinentry.package = pkgs.pinentry-gnome3;
   };
 
   gtk.gtk4.theme = null;
