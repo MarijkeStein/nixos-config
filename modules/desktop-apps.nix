@@ -26,6 +26,7 @@
     pipewire
     pulseaudio
     qrencode
+    signal-export
     system-config-printer
     thunar-volman
     thunderbird

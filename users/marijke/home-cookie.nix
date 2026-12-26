@@ -14,7 +14,6 @@
   home.stateVersion = "25.05"; # Please read the comment before changing.
 
   home.packages = [
-    pkgs.signal-export
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage

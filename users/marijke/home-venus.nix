@@ -15,7 +15,6 @@
 
   home.packages = [
     makemkv
-    pkgs.signal-export
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
