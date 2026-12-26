@@ -1,4 +1,4 @@
-{ ... }:
+{ pkgs, ... }:
 
 {
   users.users.caro = {
@@ -7,5 +7,8 @@
     isNormalUser = true;
     description = "Carolin Stein";
     extraGroups = [ "lp" "networkmanager" "wheel" ];
+    packages = with pkgs; [
+      tango-icon-theme
+    ];
   };
 }
