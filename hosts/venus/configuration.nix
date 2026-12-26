@@ -31,9 +31,6 @@
     fsType = "ext4";
   };
 
-  hardware.sane.enable = true;
-  hardware.sane.extraBackends = [ pkgs.sane-airscan ];
-
   networking.hostName = "venus";
 
   system.stateVersion = "25.05";   # Initial version of this system

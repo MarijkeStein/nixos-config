@@ -17,10 +17,6 @@
 
   networking.hostName = "kitkat";
 
-  nixpkgs.config.permittedInsecurePackages = [
-    "pynitrokey"
-  ];
-
   programs.niri.enable = true;
 
   services.displayManager.sddm = {
@@ -28,30 +24,7 @@
     wayland.enable = true;
   };
 
-#  services.pcscd.enable = true;
-
-  services.resolved.enable = true;               # needed by OpenVPN
-
-#  services.xserver.enable = true;
-#  services.xserver.displayManager.lightdm.enable = true;
-#  services.xserver.desktopManager.xfce.enable = true;
-#  services.xserver.xkb = {
-#    layout = "de";
-#    variant = "";
-#  };
-
-  system.copySystemConfiguration = true;
-
   system.stateVersion = "26.05";   # Initial version of this system
-
-#  systemd.services.openvpn-dns-link = {
-#    description = "Link openvpn-update-systemd-resolved to a predictable path";
-#    script = ''
-#      mkdir -p /etc/openvpn/scripts
-#      ln -sf ${pkgs.openvpn}/libexec/update-systemd-resolved /etc/openvpn/scripts/update-systemd-resolved
-#    '';
-#    wantedBy = [ "multi-user.target" ];
-#  };
 
   users.users."marijke" = {
     isNormalUser = true;
@@ -62,11 +35,4 @@
     ];
     shell = pkgs.fish;
   };
-
-
-#   virtualisation.virtualbox.host.enable = true;
-#   virtualisation.virtualbox.host.enableExtensionPack = true;
-
-#  xdg.portal.enable = true;
-#  xdg.portal.extraPortals = [ pkgs.xdg-desktop-portal-xapp pkgs.xdg-desktop-portal-gtk ];
 }

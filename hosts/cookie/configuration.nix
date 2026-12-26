@@ -24,7 +24,7 @@
     ../../modules/network-nfs.nix
     ../../modules/network-wifi.nix
     ../../modules/nix-flakes.nix
-    ../../modules/users/bieni.nix
+    ../../modules/users-bieni.nix
     ../../modules/users-caro.nix
     ../../modules/users-marijke.nix
   ];
