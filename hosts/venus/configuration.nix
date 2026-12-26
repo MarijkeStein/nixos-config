@@ -18,6 +18,7 @@
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
     ../../modules/network-nfs.nix
+    ../../modules/network-ssh.nix
     ../../modules/nix-autoupgrade.nix
     ../../modules/nix-flakes.nix
     ../../modules/users-marijke.nix
@@ -31,6 +32,8 @@
   };
 
   networking.hostName = "venus";
+
+  services.openssh.settings.PermitRootLogin = "yes";
 
   system.stateVersion = "25.05";   # Initial version of this system
 }

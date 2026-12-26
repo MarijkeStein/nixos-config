@@ -20,6 +20,7 @@
     ../../modules/lang-us.nix
     ../../modules/network-cifs.nix
     ../../modules/network-nfs.nix
+    ../../modules/network-ssh.nix
     ../../modules/network-vpn.nix
     ../../modules/network-wifi.nix
     ../../modules/nix-flakes.nix

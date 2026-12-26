@@ -6,9 +6,9 @@
     ../../modules/boot-systemd.nix
     ../../modules/lang-de.nix
     ../../modules/group-iniai.nix
+    ../../modules/network-ssh.nix
     ../../modules/nix-flakes.nix
     ../../modules/server-ai.nix
-    ../../modules/server-security.nix
   ];
 
   networking.firewall = {
@@ -27,20 +27,9 @@
 
   nix.settings.trusted-users = [ "root" "marijke" ];
 
-  services.openssh = {
-    enable = true;
-    settings = {
+  services.openssh.settings = {
       AllowUsers = [ "marijke" "yvonne" ];
       KbdInteractiveAuthentication = false;
-
-      # Enable Post-Quantum Key Exchange Algorithms
-      KexAlgorithms = [
-        "mlkem768x25519-sha256"
-        "sntrup761x25519-sha512@openssh.com"
-        "curve25519-sha256"
-        "curve25519-sha256@libssh.org"
-      ];
-
       PasswordAuthentication = false;
       PermitRootLogin = "no";
     };

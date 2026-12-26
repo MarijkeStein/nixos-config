@@ -16,12 +16,15 @@
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
     ../../modules/network-nfs.nix
+    ../../modules/network-ssh.nix
     ../../modules/nix-autoupgrade.nix
     ../../modules/users-caro.nix
     ../../modules/users-marijke.nix
   ];
 
   networking.hostName = "athene";
+
+  services.openssh.settings.PermitRootLogin = "yes";
 
   services.pipewire = {
     enable = true;

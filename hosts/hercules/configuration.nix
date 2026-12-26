@@ -14,6 +14,7 @@
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
     ../../modules/network-nfs.nix
+    ../../modules/network-ssh.nix
     ../../modules/nix-autoupgrade.nix
     ../../modules/users-kosi.nix
     ../../modules/users-marijke.nix
@@ -44,6 +45,8 @@
 
   programs.gamemode.enable = true;
   programs.gamescope.enable = true;
+
+  services.openssh.settings.PermitRootLogin = "yes";
 
 #   services.xserver.enable = true;
 #   services.xserver.displayManager.lightdm.enable = true;

@@ -20,10 +20,11 @@
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
     ../../modules/network-debug.nix
+    ../../modules/network-firewall.nix
     ../../modules/network-nfs.nix
+    ../../modules/network-ssh.nix
     ../../modules/network-wifi.nix
     ../../modules/nix-flakes.nix
-    ../../modules/server-security.nix
     ../../modules/users-bieni.nix
     ../../modules/users-caro.nix
     ../../modules/users-marijke.nix
@@ -32,6 +33,8 @@
   services.xserver.displayManager.lightdm.background = ../../artwork/WorldCityLightSpace.jpg;
 
   networking.hostName = "cookie";
+
+  services.openssh.settings.PermitRootLogin = "yes";
 
   system.stateVersion = "25.05";   # Initial version of this system
 }
