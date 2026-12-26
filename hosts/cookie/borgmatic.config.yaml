@@ -2,12 +2,12 @@ source_directories:
     - /home
 
 repositories:
-    - path: /pub/backup/snapshots/borg/de-off01-ookie
+    - path: /pub/backup/snapshots/borg/de-off01-cookie
       label: de-off01-cookie
 
-exclude_caches: true
-exclude_patterns:
-    - '*/.cache'
+#exclude_caches: true
+#exclude_patterns:
+#    - '*/.cache'
 
 encryption_passcommand: "cat /root/.borg-passphrase-cookie"
 
