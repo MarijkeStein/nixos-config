@@ -14,7 +14,7 @@
     ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/dev-generic-extra.nix
-    ../../modules/dev-gleam.nix
+#     ../../modules/dev-gleam.nix
     ../../modules/dev-python.nix
     ../../modules/group-family.nix
     ../../modules/lang-de.nix
@@ -28,6 +28,8 @@
     ../../modules/users-caro.nix
     ../../modules/users-marijke.nix
   ];
+
+  services.xserver.displayManager.lightdm.background = ../../artwork/WorldCityLightSpace.jpg;
 
   networking.hostName = "cookie";
 

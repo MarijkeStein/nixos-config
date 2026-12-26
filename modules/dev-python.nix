@@ -2,7 +2,7 @@
 
 {
   environment.systemPackages = with pkgs; [
-    jetbrains.pycharm
+    pycharm                                      # successor of jetbrains.pycharm
     python313
     python313Packages.ipython
     uv

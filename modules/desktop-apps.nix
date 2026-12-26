@@ -21,8 +21,8 @@
     mate-calc
     mediainfo
     meld
-    mtpfs
-    pinentry-gtk2
+    # mtpfs                               # no longer available in 26.11
+    pinentry-gnome3                       # successor of pinentry-gtk2
     pipewire
     pulseaudio
     qrencode

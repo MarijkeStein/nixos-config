@@ -40,5 +40,7 @@
     };
   };
 
+  services.xserver.displayManager.lightdm.background = ../../artwork/sunflower.jpg;
+
   system.stateVersion = "25.11";   # Initial version of this system
 }

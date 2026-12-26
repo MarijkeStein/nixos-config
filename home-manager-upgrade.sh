@@ -2,7 +2,7 @@
 
 set -euxo pipefail
 
-VERSION_NEW=26.05
+VERSION_NEW=26.11
 
 cd "users/marijke"
 

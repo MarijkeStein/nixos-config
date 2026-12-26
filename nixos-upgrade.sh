@@ -3,8 +3,8 @@
 set -uxo pipefail
 
 HOSTNAME=$(hostname)
-VERSION_OLD=25.11
-VERSION_NEW=26.05
+VERSION_OLD=26.05
+VERSION_NEW=26.11
 
 cd "hosts/${HOSTNAME}" || exit 1
 
