@@ -37,25 +37,18 @@
 
   networking.hostName = "hercules";
 
-  programs.steam = {
-    enable = true;
-    dedicatedServer.openFirewall = true;
-    remotePlay.openFirewall = true;
-  };
-
-  programs.gamemode.enable = true;
-  programs.gamescope.enable = true;
+#  programs.steam = {
+#    enable = true;
+#    dedicatedServer.openFirewall = true;
+#    remotePlay.openFirewall = true;
+#  };
+#
+#  programs.gamemode.enable = true;
+#  programs.gamescope.enable = true;
 
   services.openssh.settings.PermitRootLogin = "yes";
 
-#   services.xserver.enable = true;
-#   services.xserver.displayManager.lightdm.enable = true;
-#   services.xserver.desktopManager.xfce.enable = true;
   services.xserver.videoDrivers = [ "nvidia" ];
-#   services.xserver.xkb = {
-#     layout = "de";
-#     variant = "";
-#   };
 
   system.stateVersion = "25.05";   # Initial version of this system
 }
