@@ -14,6 +14,7 @@
 #    ../../modules/desktop-scanner.nix  # temp. disabled due to Gtk2 EOL
     ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
+    ../../modules/dev-generic-extra.nix
     ../../modules/group-family.nix
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
