@@ -11,7 +11,7 @@
     ../../modules/desktop-latex.nix
     ../../modules/desktop-media.nix
     ../../modules/desktop-office.nix
-    ../../modules/desktop-scanner.nix
+#    ../../modules/desktop-scanner.nix  # temp. disabled due to Gtk2 EOL
     ../../modules/desktop-xfce.nix
     ../../modules/dev-generic.nix
     ../../modules/group-family.nix
