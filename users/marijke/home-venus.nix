@@ -14,7 +14,7 @@
   home.stateVersion = "25.05"; # Please read the comment before changing.
 
   home.packages = [
-    makemkv
+    pkgs.makemkv
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
@@ -38,6 +38,8 @@
   home.sessionVariables = {
     EDITOR = "mcedit";
   };
+
+  nixpkgs.config.allowUnfree = true;
 
   programs.bash = {
     enable = true;
