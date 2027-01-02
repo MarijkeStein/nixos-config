@@ -17,6 +17,7 @@
     ../../modules/group-family.nix
     ../../modules/lang-de.nix
     ../../modules/mount-of1-pub.nix
+    ../../modules/network-debug.nix
     ../../modules/network-nfs.nix
     ../../modules/network-ssh.nix
     ../../modules/nix-autoupgrade.nix
